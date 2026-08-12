@@ -30,4 +30,9 @@ public class utilidades {
             num[i]=num[i]*a;
         }
     }
+    public void sumArreglo(int[]num, int a){
+        for (int i = 0; i < num.length; i++) {
+            num[i]=num[i]*a;
+        }
+    }
 }

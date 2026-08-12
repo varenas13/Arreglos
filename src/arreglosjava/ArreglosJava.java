@@ -16,16 +16,18 @@ public class ArreglosJava {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        int [] numeros = new int [5];
-        utilidades util= new utilidades();
+        int[] numeros = new int[5];
+        utilidades util = new utilidades();
         util.leer(numeros);
-         System.out.println("los datos son");
+        System.out.println("los datos son");
         util.imprimir(numeros);
         System.out.println("los datos multiplicados son ");
         util.multArreglo(numeros, 2);
         util.imprimir(numeros);
-       
-        
+        System.out.println("los datos sumados son ");
+        util.sumArreglo(numeros, 5);
+        util.imprimir(numeros);
+
     }
-    
+
 }
