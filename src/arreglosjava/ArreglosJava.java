@@ -21,6 +21,9 @@ public class ArreglosJava {
         util.leer(numeros);
          System.out.println("los datos son");
         util.imprimir(numeros);
+        System.out.println("los datos multiplicados son ");
+        util.multArreglo(numeros, 2);
+        util.imprimir(numeros);
        
         
     }

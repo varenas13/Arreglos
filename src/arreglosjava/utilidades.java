@@ -25,4 +25,9 @@ public class utilidades {
             System.out.println(num[i]);
         }
     }
+    public void multArreglo(int[]num, int a){
+        for (int i = 0; i < num.length; i++) {
+            num[i]=num[i]*a;
+        }
+    }
 }
